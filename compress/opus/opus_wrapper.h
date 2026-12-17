@@ -1,4 +1,4 @@
-#pragma once
+﻿#pragma once
 // Opus 编解码器封装
 //
 // === 启用 Opus 压缩的步骤 ===
